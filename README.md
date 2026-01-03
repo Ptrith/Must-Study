@@ -1,6 +1,6 @@
 # muststudy
 
-A new Flutter project.
+A comprehensive Flutter-based learning management platform with resource sharing, Q&A forum, AI assistant, achievement tracking, and data visualization. Cross-platform support for Android, iOS, Web, macOS, Linux, and Windows.
 
 ## Getting Started
 
